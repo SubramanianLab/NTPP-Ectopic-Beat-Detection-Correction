@@ -22,8 +22,8 @@ Several properties make the method practical for long recordings:
 The code requires Python 3.9 or later, along with NumPy, SciPy, and PyTorch. A GPU is not needed.
 
 ```bash
-git clone [repository URL]
-cd ntpp-beat-correction
+git clone https://github.com/SubramanianLab/NTPP-Ectopic-Beat-Detection-Correction.git
+cd NTPP-Ectopic-Beat-Detection-Correction
 pip install -r requirements.txt
 ```
 
